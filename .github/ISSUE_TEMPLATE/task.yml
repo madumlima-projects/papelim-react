@@ -1,0 +1,41 @@
+name: Task
+description: Nova tarefa para o board
+title: "[Área]: "
+labels: []
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição
+      description: O que precisa ser feito?
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Tipo
+      options:
+        - Feature
+        - Bug
+        - Chore
+        - Docs
+        - Refactor
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridade
+      options:
+        - Urgente
+        - Alta
+        - Média
+        - Baixa
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimativa (pontos ou horas)
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
