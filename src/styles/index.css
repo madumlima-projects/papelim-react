@@ -1,1 +1,56 @@
 @import 'reset.css';
+
+/* Light Mode is default */
+:root {
+    --bg-color: #f8f9fa;
+    --surface: #ffffff;
+    --surface-alt: #f8f9fa;
+    --text-primary: #202124;
+    --text-secondary: #6b7280;
+    --accent-blue: #e3f2fd;
+    --accent-green: #e8f5e9;
+    --accent-purple: #ede7f6;
+    --accent-orange: #fbe9e7;
+    --accent-pink: #fce4ec;
+    --accent-yellow: #fff9c4;
+    --border: rgba(0, 0, 0, 0.1);
+    --border-hover: rgba(0, 0, 0, 0.06);
+
+    /* spacing variables */
+    --spacing-1: 4px;
+    --spacing-2: 8px;
+    --spacing-3: 12px;
+    --spacing-4: 16px;
+    --spacing-5: 20px;
+    --spacing-6: 24px;
+    --spacing-8: 32px;
+    --spacing-10: 40px;
+
+    /* radius variables */
+    --sm: 6px;
+    --md: 10px;
+    --lg: 14px;
+    --full: 999px;
+}
+
+/* Dark Mode applied when data-theme attribute is set */
+[data-theme="dark"] {
+    --bg-color: #1e1e1e;
+    --surface: #2a2a2a;
+    --surface-alt: #252525;
+    --text-primary: #e8eaed;
+    --text-secondary: #9aa0a6;
+    --accent-blue: #e3f2fd;
+    --accent-green: #e8f5e9;
+    --accent-purple: #ede7f6;
+    --accent-orange: #fbe9e7;
+    --accent-pink: #fce4ec;
+    --accent-yellow: #fff9c4;
+    --border: rgba(255, 255, 255, 0.1);
+    --border-hover: rgba(255, 255, 255, 0.06);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+}
