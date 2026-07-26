@@ -1,0 +1,61 @@
+.NoteContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 264px;
+    height: 174px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: var(--spacing-3);
+    overflow: hidden;
+}
+
+.NoteInfo {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.NoteInfo p {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 6px;
+    scrollbar-width: thin;
+    color: var(--text-secondary);
+}
+
+.NoteInfo p::-webkit-scrollbar {
+    width: 6px;
+}
+
+.NoteInfo p::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.NoteInfo p::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: var(--full);
+}
+
+.NoteHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.Icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--text-secondary);
+}
+
+.ActionBar {
+    display: flex;
+    gap: 8px;
+    padding-top: var(--spacing-3);
+    flex-shrink: 0;
+}
