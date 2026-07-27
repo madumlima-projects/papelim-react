@@ -2,15 +2,15 @@ import styles from "./NoteCard.module.css";
 import {Icon} from "@mdi/react";
 import {mdiPinOutline, mdiPaletteOutline, mdiFormatText, mdiBellOutline, mdiArchiveOutline, mdiLabelOutline, mdiTrashCanOutline} from "@mdi/js";
 
-export default function NoteCard() {
+export default function NoteCard({title, description, id}) {
     return (
-        <div className={styles.NoteContainer}>
+        <div className={styles.NoteContainer} id={id}>
             <div className={styles.NoteInfo}>
                 <div className={styles.NoteHeader}>
-                    <h2>Title</h2>
+                    <h2>{title}</h2>
                     <Icon path={mdiPinOutline} className={styles.Icon} />
                 </div>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dignissim pharetra luctus. Vestibulum ligula quam, aliquam at ipsum ac, porttitor tincidunt dui. In ligula lorem, egestas nec sagittis et, sodales id neque. Ut pulvinar enim sem, id laoreet elit hendrerit in. Praesent venenatis luctus pellentesque. Cras pharetra nunc eget lectus elementum congue. In massa neque, hendrerit ac lacus sit amet, aliquam lacinia felis. Nulla at nisl quis massa porttitor condimentum vel at justo.</p>
+                <p>{description}</p>
             </div>
             <div className={styles.ActionBar}>
                 <Icon path={mdiFormatText} className={styles.Icon} title={"Format text"}/>
