@@ -1,0 +1,67 @@
+.ComposeBoxContainer {
+    width: 525px;
+    height: 138px;
+    background-color: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: var(--lg);
+    border: 1px solid var(--border);
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    padding: var(--spacing-3);
+}
+
+.NoteInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.NoteInfo input {
+    border: none;
+}
+
+.NoteTitle {
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.NoteDescription {
+    border: none;
+    color: var(--text-secondary);
+    resize: none;
+}
+
+.NoteTitle:focus, .NoteDescription:focus {
+    outline: none;
+}
+
+.ActionBar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Toolbar {
+    width: 256px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Icon {
+    width: 20px;
+    height: 20px;
+    color: var(--text-secondary);
+}
+
+.ActionButton {
+    border: none;
+    background: none;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.ActionButton:hover {
+    cursor: pointer;
+    background-color: var(--bg-color);
+    border-radius: var(--sm);
+}
