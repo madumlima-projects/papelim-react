@@ -1,0 +1,12 @@
+.NoteGridContainer {
+    width: 95%;
+    border: 1px dashed purple;
+    margin: 0 auto;
+    padding: var(--spacing-3);
+}
+
+.Pinned, .Others {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(264px, 1fr));
+    gap: var(--spacing-4);
+}
